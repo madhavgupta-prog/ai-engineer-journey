@@ -55,8 +55,7 @@ def main() -> None:
 
     # Token usage = how much input/output the model processed (costs money!).
     usage = response.usage
-    print(f"Usage: prompt={usage.prompt_tokens}, "
-          f"completion={usage.completion_tokens}, total={usage.total_tokens}")
+    print(f"Usage: prompt={usage.prompt_tokens}, "f"completion={usage.completion_tokens}, total={usage.total_tokens}")
 
 
 if __name__ == "__main__":
